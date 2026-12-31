@@ -1,226 +1,7 @@
 {
-  "last_run": "2026-12-31T13:52:01.718498+00:00",
-  "rotation_index": 14,
+  "last_run": "2026-12-31T23:07:30.616256+00:00",
+  "rotation_index": 16,
   "prices": {
-    "DUS-BOM|2027-01-01|2027-02-28": {
-      "origin": "DUS",
-      "destination": "BOM",
-      "price": 676.0,
-      "outbound_date": "2027-01-01",
-      "return_date": "2027-02-28",
-      "airline": "Air Arabia",
-      "stops_out": 1,
-      "total_duration_min": 1165,
-      "layovers": [
-        {
-          "airport": "SHJ",
-          "duration_min": 585
-        }
-      ],
-      "link": "https://www.google.com/travel/flights?q=Flights%20from%20DUS%20to%20BOM%20on%202027-01-01%20returning%202027-02-28",
-      "checked_at": "2026-12-27T12:38:18.014770+00:00"
-    },
-    "CDG-BOM|2027-01-01|2027-02-28": {
-      "origin": "CDG",
-      "destination": "BOM",
-      "price": 752.0,
-      "outbound_date": "2027-01-01",
-      "return_date": "2027-02-28",
-      "airline": "Oman Air",
-      "stops_out": 1,
-      "total_duration_min": 705,
-      "layovers": [
-        {
-          "airport": "MCT",
-          "duration_min": 125
-        }
-      ],
-      "link": "https://www.google.com/travel/flights?q=Flights%20from%20CDG%20to%20BOM%20on%202027-01-01%20returning%202027-02-28",
-      "checked_at": "2026-12-27T12:38:18.014770+00:00"
-    },
-    "AMS-BOM|2027-01-01|2027-02-28": {
-      "origin": "AMS",
-      "destination": "BOM",
-      "price": 542.0,
-      "outbound_date": "2027-01-01",
-      "return_date": "2027-02-28",
-      "airline": "Oman Air",
-      "stops_out": 1,
-      "total_duration_min": 1995,
-      "layovers": [
-        {
-          "airport": "MCT",
-          "duration_min": 1425
-        }
-      ],
-      "link": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20BOM%20on%202027-01-01%20returning%202027-02-28",
-      "checked_at": "2026-12-27T12:38:18.014770+00:00"
-    },
-    "DUS-DEL|2027-01-01|2027-02-28": {
-      "origin": "DUS",
-      "destination": "DEL",
-      "price": 686.0,
-      "outbound_date": "2027-01-01",
-      "return_date": "2027-02-28",
-      "airline": "Air Arabia",
-      "stops_out": 1,
-      "total_duration_min": 975,
-      "layovers": [
-        {
-          "airport": "SHJ",
-          "duration_min": 385
-        }
-      ],
-      "link": "https://www.google.com/travel/flights?q=Flights%20from%20DUS%20to%20DEL%20on%202027-01-01%20returning%202027-02-28",
-      "checked_at": "2026-12-27T12:38:18.014770+00:00"
-    },
-    "BRU-CCU|2027-01-01|2027-02-28": {
-      "origin": "BRU",
-      "destination": "CCU",
-      "price": 767.0,
-      "outbound_date": "2027-01-01",
-      "return_date": "2027-02-28",
-      "airline": "Emirates",
-      "stops_out": 1,
-      "total_duration_min": 1090,
-      "layovers": [
-        {
-          "airport": "DXB",
-          "duration_min": 435
-        }
-      ],
-      "link": "https://www.google.com/travel/flights?q=Flights%20from%20BRU%20to%20CCU%20on%202027-01-01%20returning%202027-02-28",
-      "checked_at": "2026-12-27T12:38:18.014770+00:00"
-    },
-    "CDG-DEL|2027-01-01|2027-02-28": {
-      "origin": "CDG",
-      "destination": "DEL",
-      "price": 1050.0,
-      "outbound_date": "2027-01-01",
-      "return_date": "2027-02-28",
-      "airline": "Air France",
-      "stops_out": 0,
-      "total_duration_min": 505,
-      "layovers": [],
-      "link": "https://www.google.com/travel/flights?q=Flights%20from%20CDG%20to%20DEL%20on%202027-01-01%20returning%202027-02-28",
-      "checked_at": "2026-12-27T12:38:18.014770+00:00"
-    },
-    "AMS-BOM|2027-01-01|2027-03-05": {
-      "origin": "AMS",
-      "destination": "BOM",
-      "price": 542.0,
-      "outbound_date": "2027-01-01",
-      "return_date": "2027-03-05",
-      "airline": "Oman Air",
-      "stops_out": 1,
-      "total_duration_min": 1995,
-      "layovers": [
-        {
-          "airport": "MCT",
-          "duration_min": 1425
-        }
-      ],
-      "link": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20BOM%20on%202027-01-01%20returning%202027-03-05",
-      "checked_at": "2026-12-27T12:38:18.014770+00:00"
-    },
-    "CDG-BOM|2027-01-01|2027-03-05": {
-      "origin": "CDG",
-      "destination": "BOM",
-      "price": 754.0,
-      "outbound_date": "2027-01-01",
-      "return_date": "2027-03-05",
-      "airline": "Kuwait Airways",
-      "stops_out": 1,
-      "total_duration_min": 800,
-      "layovers": [
-        {
-          "airport": "KWI",
-          "duration_min": 195
-        }
-      ],
-      "link": "https://www.google.com/travel/flights?q=Flights%20from%20CDG%20to%20BOM%20on%202027-01-01%20returning%202027-03-05",
-      "checked_at": "2026-12-27T12:38:18.014770+00:00"
-    },
-    "DUS-DEL|2027-01-01|2027-03-05": {
-      "origin": "DUS",
-      "destination": "DEL",
-      "price": 686.0,
-      "outbound_date": "2027-01-01",
-      "return_date": "2027-03-05",
-      "airline": "Air Arabia",
-      "stops_out": 1,
-      "total_duration_min": 975,
-      "layovers": [
-        {
-          "airport": "SHJ",
-          "duration_min": 385
-        }
-      ],
-      "link": "https://www.google.com/travel/flights?q=Flights%20from%20DUS%20to%20DEL%20on%202027-01-01%20returning%202027-03-05",
-      "checked_at": "2026-12-27T12:38:18.014770+00:00"
-    },
-    "RTM-BOM|2027-01-01|2027-03-05": {
-      "origin": "RTM",
-      "destination": "BOM",
-      "price": 698.0,
-      "outbound_date": "2027-01-01",
-      "return_date": "2027-03-05",
-      "airline": "British Airways",
-      "stops_out": 1,
-      "total_duration_min": 1695,
-      "layovers": [
-        {
-          "airport": "LCY",
-          "duration_min": 1095
-        }
-      ],
-      "link": "https://www.google.com/travel/flights?q=Flights%20from%20RTM%20to%20BOM%20on%202027-01-01%20returning%202027-03-05",
-      "checked_at": "2026-12-27T12:38:18.014770+00:00"
-    },
-    "AMS-CCU|2027-01-01|2027-03-05": {
-      "origin": "AMS",
-      "destination": "CCU",
-      "price": 767.0,
-      "outbound_date": "2027-01-01",
-      "return_date": "2027-03-05",
-      "airline": "Emirates",
-      "stops_out": 1,
-      "total_duration_min": 1005,
-      "layovers": [
-        {
-          "airport": "DXB",
-          "duration_min": 345
-        }
-      ],
-      "link": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20CCU%20on%202027-01-01%20returning%202027-03-05",
-      "checked_at": "2026-12-27T12:38:18.014770+00:00"
-    },
-    "CDG-DEL|2027-01-01|2027-03-05": {
-      "origin": "CDG",
-      "destination": "DEL",
-      "price": 963.0,
-      "outbound_date": "2027-01-01",
-      "return_date": "2027-03-05",
-      "airline": "Air France",
-      "stops_out": 0,
-      "total_duration_min": 505,
-      "layovers": [],
-      "link": "https://www.google.com/travel/flights?q=Flights%20from%20CDG%20to%20DEL%20on%202027-01-01%20returning%202027-03-05",
-      "checked_at": "2026-12-27T12:38:18.014770+00:00"
-    },
-    "AMS-DEL|2027-01-01|2027-03-05": {
-      "origin": "AMS",
-      "destination": "DEL",
-      "price": 1285.0,
-      "outbound_date": "2027-01-01",
-      "return_date": "2027-03-05",
-      "airline": "Air India",
-      "stops_out": 0,
-      "total_duration_min": 555,
-      "layovers": [],
-      "link": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20DEL%20on%202027-01-01%20returning%202027-03-05",
-      "checked_at": "2026-12-27T12:38:18.014770+00:00"
-    },
     "DUS-BOM|2027-01-04|2027-02-22": {
       "origin": "DUS",
       "destination": "BOM",
@@ -1384,6 +1165,253 @@
       ],
       "link": "https://www.google.com/travel/flights?q=Flights%20from%20BRU%20to%20CCU%20on%202027-01-01%20returning%202027-02-25",
       "checked_at": "2026-12-31T13:52:01.718498+00:00"
+    },
+    "CDG-BOM|2027-01-01|2027-02-28": {
+      "origin": "CDG",
+      "destination": "BOM",
+      "price": 755.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-02-28",
+      "airline": "Kuwait Airways",
+      "stops_out": 1,
+      "total_duration_min": 800,
+      "layovers": [
+        {
+          "airport": "KWI",
+          "duration_min": 200
+        }
+      ],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20CDG%20to%20BOM%20on%202027-01-01%20returning%202027-02-28",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
+    },
+    "AMS-DEL|2027-01-01|2027-02-28": {
+      "origin": "AMS",
+      "destination": "DEL",
+      "price": 757.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-02-28",
+      "airline": "Oman Air",
+      "stops_out": 1,
+      "total_duration_min": 870,
+      "layovers": [
+        {
+          "airport": "MCT",
+          "duration_min": 285
+        }
+      ],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20DEL%20on%202027-01-01%20returning%202027-02-28",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
+    },
+    "AMS-BOM|2027-01-01|2027-02-28": {
+      "origin": "AMS",
+      "destination": "BOM",
+      "price": 557.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-02-28",
+      "airline": "Oman Air",
+      "stops_out": 1,
+      "total_duration_min": 1995,
+      "layovers": [
+        {
+          "airport": "MCT",
+          "duration_min": 1425
+        }
+      ],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20BOM%20on%202027-01-01%20returning%202027-02-28",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
+    },
+    "AMS-CCU|2027-01-01|2027-02-28": {
+      "origin": "AMS",
+      "destination": "CCU",
+      "price": 878.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-02-28",
+      "airline": "Etihad",
+      "stops_out": 1,
+      "total_duration_min": 1785,
+      "layovers": [
+        {
+          "airport": "AUH",
+          "duration_min": 1115
+        }
+      ],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20CCU%20on%202027-01-01%20returning%202027-02-28",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
+    },
+    "BRU-BOM|2027-01-01|2027-02-28": {
+      "origin": "BRU",
+      "destination": "BOM",
+      "price": 894.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-02-28",
+      "airline": "EgyptAir",
+      "stops_out": 1,
+      "total_duration_min": 1795,
+      "layovers": [
+        {
+          "airport": "CAI",
+          "duration_min": 1200
+        }
+      ],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20BRU%20to%20BOM%20on%202027-01-01%20returning%202027-02-28",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
+    },
+    "CDG-DEL|2027-01-01|2027-02-28": {
+      "origin": "CDG",
+      "destination": "DEL",
+      "price": 994.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-02-28",
+      "airline": "SWISS",
+      "stops_out": 1,
+      "total_duration_min": 650,
+      "layovers": [
+        {
+          "airport": "ZRH",
+          "duration_min": 100
+        }
+      ],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20CDG%20to%20DEL%20on%202027-01-01%20returning%202027-02-28",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
+    },
+    "CDG-CCU|2027-01-01|2027-02-28": {
+      "origin": "CDG",
+      "destination": "CCU",
+      "price": 1040.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-02-28",
+      "airline": "Emirates",
+      "stops_out": 1,
+      "total_duration_min": 765,
+      "layovers": [
+        {
+          "airport": "DXB",
+          "duration_min": 105
+        }
+      ],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20CDG%20to%20CCU%20on%202027-01-01%20returning%202027-02-28",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
+    },
+    "CDG-BOM|2027-01-01|2027-03-05": {
+      "origin": "CDG",
+      "destination": "BOM",
+      "price": 755.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-03-05",
+      "airline": "Kuwait Airways",
+      "stops_out": 1,
+      "total_duration_min": 800,
+      "layovers": [
+        {
+          "airport": "KWI",
+          "duration_min": 200
+        }
+      ],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20CDG%20to%20BOM%20on%202027-01-01%20returning%202027-03-05",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
+    },
+    "AMS-BOM|2027-01-01|2027-03-05": {
+      "origin": "AMS",
+      "destination": "BOM",
+      "price": 829.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-03-05",
+      "airline": "IndiGo",
+      "stops_out": 0,
+      "total_duration_min": 545,
+      "layovers": [],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20BOM%20on%202027-01-01%20returning%202027-03-05",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
+    },
+    "AMS-DEL|2027-01-01|2027-03-05": {
+      "origin": "AMS",
+      "destination": "DEL",
+      "price": 854.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-03-05",
+      "airline": "Oman Air",
+      "stops_out": 1,
+      "total_duration_min": 870,
+      "layovers": [
+        {
+          "airport": "MCT",
+          "duration_min": 285
+        }
+      ],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20DEL%20on%202027-01-01%20returning%202027-03-05",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
+    },
+    "AMS-CCU|2027-01-01|2027-03-05": {
+      "origin": "AMS",
+      "destination": "CCU",
+      "price": 869.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-03-05",
+      "airline": "Etihad",
+      "stops_out": 1,
+      "total_duration_min": 1785,
+      "layovers": [
+        {
+          "airport": "AUH",
+          "duration_min": 1115
+        }
+      ],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20CCU%20on%202027-01-01%20returning%202027-03-05",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
+    },
+    "BRU-BOM|2027-01-01|2027-03-05": {
+      "origin": "BRU",
+      "destination": "BOM",
+      "price": 876.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-03-05",
+      "airline": "EgyptAir",
+      "stops_out": 1,
+      "total_duration_min": 1795,
+      "layovers": [
+        {
+          "airport": "CAI",
+          "duration_min": 1200
+        }
+      ],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20BRU%20to%20BOM%20on%202027-01-01%20returning%202027-03-05",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
+    },
+    "CDG-DEL|2027-01-01|2027-03-05": {
+      "origin": "CDG",
+      "destination": "DEL",
+      "price": 994.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-03-05",
+      "airline": "SWISS",
+      "stops_out": 1,
+      "total_duration_min": 650,
+      "layovers": [
+        {
+          "airport": "ZRH",
+          "duration_min": 100
+        }
+      ],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20CDG%20to%20DEL%20on%202027-01-01%20returning%202027-03-05",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
+    },
+    "BRU-CCU|2027-01-01|2027-03-05": {
+      "origin": "BRU",
+      "destination": "CCU",
+      "price": 1068.0,
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-03-05",
+      "airline": "Emirates",
+      "stops_out": 1,
+      "total_duration_min": 740,
+      "layovers": [
+        {
+          "airport": "DXB",
+          "duration_min": 100
+        }
+      ],
+      "link": "https://www.google.com/travel/flights?q=Flights%20from%20BRU%20to%20CCU%20on%202027-01-01%20returning%202027-03-05",
+      "checked_at": "2026-12-31T23:07:30.616256+00:00"
     }
   }
 }
